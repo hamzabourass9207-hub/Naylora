@@ -1,0 +1,18 @@
+{
+  "name": "Naylora",
+  "short_name": "Naylora",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf3eb",
+  "theme_color": "#edf3eb",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
